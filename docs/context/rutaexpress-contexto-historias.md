@@ -2,7 +2,7 @@
 
 ## 📖 Contexto
 
-Es 2026. **RutaExpress** es una empresa de logística que en los últimos dos
+**RutaExpress** es una empresa de logística que en los últimos dos
 años pasó de operar en una sola ciudad a hacer envíos entre varias ciudades
 de la región. Transportan paquetes y encomiendas para comercios y clientes
 particulares, usando una flota propia de camionetas/camiones y conductores
